@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-13T04:50:44+00:00",
+ "generated_utc": "2026-12-14T03:57:53+00:00",
  "errors": [],
  "crypto": {
-  "total_mcap_usd": 1772270598254.8706,
-  "as_of": "2026-12-13T04:48:17+00:00",
+  "total_mcap_usd": 1730801531529.1763,
+  "as_of": "2026-12-14T03:52:39+00:00",
   "source": "CoinGecko"
  },
  "gold": {
-  "price_usd_oz": 3707.05,
-  "value_usd": 26721148126147.426,
-  "as_of": "2026-12-13T04:50:44.461771+00:00",
+  "price_usd_oz": 3685.53,
+  "value_usd": 26566027718363.69,
+  "as_of": "2026-12-14T03:57:53.996950+00:00",
   "source": "PAX Gold token price on CoinGecko (tracks 1 oz of gold)"
  },
  "fx": {
