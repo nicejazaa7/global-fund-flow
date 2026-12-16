@@ -1,22 +1,24 @@
 {
- "generated_utc": "2026-12-15T10:16:50+00:00",
- "errors": [],
+ "generated_utc": "2026-12-16T06:05:01+00:00",
+ "errors": [
+  "etf IBIT: iShares page layout changed"
+ ],
  "crypto": {
-  "total_mcap_usd": 1660144998679.43,
-  "as_of": "2026-12-15T10:07:53+00:00",
+  "total_mcap_usd": 1685361896479.66,
+  "as_of": "2026-12-16T06:02:33+00:00",
   "source": "CoinGecko"
  },
  "gold": {
-  "price_usd_oz": 3686.56,
-  "value_usd": 26573452161673.043,
-  "as_of": "2026-12-15T10:16:50.756730+00:00",
+  "price_usd_oz": 3662.42,
+  "value_usd": 26399446276733.48,
+  "as_of": "2026-12-16T06:05:01.864919+00:00",
   "source": "PAX Gold token price on CoinGecko (tracks 1 oz of gold)"
  },
  "fx": {
-  "EURUSD": 1.0754,
-  "USDCNY": 6.6920215733680495,
-  "USDJPY": 161.8653524270039,
-  "as_of": "2026-12-14",
+  "EURUSD": 1.0733,
+  "USDCNY": 6.698593124010063,
+  "USDJPY": 162.04229945029348,
+  "as_of": "2026-12-15",
   "source": "ECB reference rates"
  },
  "money": [
@@ -31,7 +33,7 @@
   {
    "id": "EZ",
    "label": "Eurozone M2",
-   "usd_tn": 17.787818236199996,
+   "usd_tn": 17.753082864899998,
    "as_of": "2026-10",
    "source": "ECB data portal",
    "url": "https://data.ecb.europa.eu/"
@@ -39,7 +41,7 @@
   {
    "id": "CN",
    "label": "China M2",
-   "usd_tn": 53.65493760942667,
+   "usd_tn": 53.6023002670524,
    "as_of": "2026-10-31",
    "source": "PBOC, Financial Statistics Report (October 2026), entered by hand",
    "url": "https://www.pbc.gov.cn/en/3688247/3688978/3709137/2026111713594664567/index.html"
@@ -47,7 +49,7 @@
   {
    "id": "JP",
    "label": "Japan M2",
-   "usd_tn": 7.978236111909003,
+   "usd_tn": 7.969524034038639,
    "as_of": "2026-10",
    "source": "Bank of Japan, Money Stock (preliminary, monthly average), entered by hand",
    "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf"
@@ -4761,12 +4763,6 @@
    "source": "State Street (SSGA) daily NAV history",
    "history": [
     [
-     "2025-12-08",
-     385.211148,
-     366700000.0,
-     141256928064.95
-    ],
-    [
      "2025-12-09",
      386.103745,
      366300000.0,
@@ -6319,6 +6315,12 @@
      337.247172,
      360900000.0,
      121712504369.87
+    ],
+    [
+     "2026-12-15",
+     338.521919,
+     360900000.0,
+     122172560406.11
     ]
    ]
   },
