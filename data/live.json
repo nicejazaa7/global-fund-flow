@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-19T17:14:51+00:00",
+ "generated_utc": "2026-12-20T17:28:50+00:00",
  "errors": [
   "money US: HTTP Error 403: Forbidden",
   "etf IBIT: iShares page layout changed"
  ],
  "crypto": {
-  "total_mcap_usd": 1773121166279.627,
-  "as_of": "2026-12-19T17:06:41+00:00",
+  "total_mcap_usd": 1731559287980.4573,
+  "as_of": "2026-12-20T17:20:56+00:00",
   "source": "CoinGecko"
  },
  "gold": {
-  "price_usd_oz": 3636.19,
-  "value_usd": 26210375259253.586,
-  "as_of": "2026-12-19T17:14:51.319829+00:00",
+  "price_usd_oz": 3629.61,
+  "value_usd": 26162945320442.387,
+  "as_of": "2026-12-20T17:28:50.336700+00:00",
   "source": "PAX Gold token price on CoinGecko (tracks 1 oz of gold)"
  },
  "fx": {
