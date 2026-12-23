@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-22T19:34:46+00:00",
+ "generated_utc": "2026-12-23T19:15:00+00:00",
  "errors": [
   "etf IBIT: iShares page layout changed"
  ],
  "crypto": {
-  "total_mcap_usd": 1703464620744.6091,
-  "as_of": "2026-12-22T19:29:16+00:00",
+  "total_mcap_usd": 1755057107415.3843,
+  "as_of": "2026-12-23T19:13:43+00:00",
   "source": "CoinGecko"
  },
  "gold": {
-  "price_usd_oz": 3573.74,
-  "value_usd": 25760223332390.473,
-  "as_of": "2026-12-22T19:34:46.178072+00:00",
+  "price_usd_oz": 3584.1,
+  "value_usd": 25834900257327.25,
+  "as_of": "2026-12-23T19:15:00.857279+00:00",
   "source": "PAX Gold token price on CoinGecko (tracks 1 oz of gold)"
  },
  "fx": {
-  "EURUSD": 1.069,
-  "USDCNY": 6.706454630495791,
-  "USDJPY": 161.68381665107577,
-  "as_of": "2026-12-22",
+  "EURUSD": 1.0678,
+  "USDCNY": 6.703034276081662,
+  "USDJPY": 161.76250234126238,
+  "as_of": "2026-12-23",
   "source": "ECB reference rates"
  },
  "money": [
@@ -33,7 +33,7 @@
   {
    "id": "EZ",
    "label": "Eurozone M2",
-   "usd_tn": 17.681958057,
+   "usd_tn": 17.6621092734,
    "as_of": "2026-10",
    "source": "ECB data portal",
    "url": "https://data.ecb.europa.eu/"
@@ -41,7 +41,7 @@
   {
    "id": "CN",
    "label": "China M2",
-   "usd_tn": 53.53946604921051,
+   "usd_tn": 53.566785609500535,
    "as_of": "2026-10-31",
    "source": "PBOC, Financial Statistics Report (October 2026), entered by hand",
    "url": "https://www.pbc.gov.cn/en/3688247/3688978/3709137/2026111713594664567/index.html"
@@ -49,7 +49,7 @@
   {
    "id": "JP",
    "label": "Japan M2",
-   "usd_tn": 7.987193936588753,
+   "usd_tn": 7.983308747756617,
    "as_of": "2026-10",
    "source": "Bank of Japan, Money Stock (preliminary, monthly average), entered by hand",
    "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf"
@@ -61,12 +61,6 @@
    "name": "SPDR S&P 500 ETF",
    "source": "State Street (SSGA) daily NAV history",
    "history": [
-    [
-     "2025-12-09",
-     682.91158,
-     1052732116.0,
-     718922952401.46
-    ],
     [
      "2025-12-10",
      687.530297,
@@ -1620,6 +1614,12 @@
      731.659949,
      1078982116.0,
      789448000073.56
+    ],
+    [
+     "2026-12-22",
+     728.567406,
+     1068782116.0,
+     778679813918.81
     ]
    ]
   },
@@ -1628,12 +1628,6 @@
    "name": "SPDR Portfolio Emerging Markets ETF",
    "source": "State Street (SSGA) daily NAV history",
    "history": [
-    [
-     "2025-12-09",
-     46.869291,
-     329400000.0,
-     15438744301.42
-    ],
     [
      "2025-12-10",
      46.973562,
@@ -3187,6 +3181,12 @@
      46.111402,
      340400000.0,
      15696321206.02
+    ],
+    [
+     "2026-12-22",
+     45.616073,
+     340400000.0,
+     15527711314.29
     ]
    ]
   },
@@ -3195,12 +3195,6 @@
    "name": "SPDR Portfolio Aggregate Bond ETF",
    "source": "State Street (SSGA) daily NAV history",
    "history": [
-    [
-     "2025-12-09",
-     25.732296,
-     352400264.0,
-     9068068071.95
-    ],
     [
      "2025-12-10",
      25.806913,
@@ -4754,6 +4748,12 @@
      24.641568,
      433300264.0,
      10677197810.19
+    ],
+    [
+     "2026-12-22",
+     24.534889,
+     431900264.0,
+     10596624967.39
     ]
    ]
   },
@@ -4762,12 +4762,6 @@
    "name": "SPDR Gold Shares",
    "source": "State Street (SSGA) daily NAV history",
    "history": [
-    [
-     "2025-12-15",
-     396.917877,
-     367600000.0,
-     145907011508.71
-    ],
     [
      "2025-12-16",
      397.681571,
@@ -6321,6 +6315,12 @@
      331.481327,
      364200000.0,
      120725499304.37
+    ],
+    [
+     "2026-12-22",
+     330.424149,
+     364200000.0,
+     120340475173.71
     ]
    ]
   },
